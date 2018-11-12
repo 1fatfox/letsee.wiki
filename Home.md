@@ -1,1 +1,7 @@
-Welcome to the letsee wiki!
+#  zesty
+
+
+----:broken_heart:
+
+
+:neckbeard: 
