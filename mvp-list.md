@@ -9,7 +9,7 @@
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can search, create, update, view and show products
-* Users can't use certain features without logging in (reviews/reviews/additions)
+* Users can't use certain features without logging in (reviews/editions)
 * Users can view and search products without logging in
 ###### deadline: Thursday, Nov. 15th
 
