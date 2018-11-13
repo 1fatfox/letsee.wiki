@@ -2,8 +2,6 @@
 
 ***
 
-***
-
 ### Hosting on Heroku
 ###### deadline: Wednesday, Nov. 14th
 
