@@ -32,11 +32,12 @@
       },
       4: {
         id: 4,
-        title: "blue bird painting"
-        description: "little blue birds facing the horizon sitting on a fence - 100% bamboo frame"
+        title: "Hummingbird art, blue wall art, watercolor painting, bird art, flying birds, watercolor art, large wall art, bird wall art, large canvas art"
+        description: "Hummingbird Art. Blue Flying Bird Prints. Large Watercolor Wall Art. Set Of 2 Prints. Copy of original painting. Paper. Set of 2 prints"
         image_url: "",
         price: 35,
         ownerId: 3,
+        shop: 'MyGallerWall'  
         commentsIds: [],
       }
       5: {
