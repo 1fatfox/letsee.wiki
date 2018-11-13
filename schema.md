@@ -74,6 +74,7 @@
  | 5 |`:cart_products`| `id`, `product_id` `cart_id`                                                             | 
  |   |                |                                                                                          |
 
+***
 
 |   |                   |     |                     BONUS                     |    ---   |
 |---|       ---         | --- |                      ---                      |    ---   |
