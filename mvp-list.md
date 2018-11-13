@@ -13,15 +13,15 @@
 * Users can view and search products without logging in
 ###### deadline: Thursday, Nov. 15th
 
-### Products             
+### Products
+* Users logged in can create, update, and delete products             
 * Products have an index page (home page!)
 * Products have a show page: 
   * includes `:title`, `:description`, `:price`, `:shop`, `avg_rating`                                       
-* Users logged in can create, update, and delete products
 ###### deadline: Monday - Tuesday, Nov. 19th
 
 ### Carts
-* Cart belongs to a user
+* Users logged in can add and update their cart
 * Cart can have many products
 * Cart has a show page
 * Cart can be updated by a user
