@@ -28,7 +28,8 @@
 
 ### Reviews
 * Review belongs to a user
-* Review belongs to a product and are displayed on product's show page
+* Review belongs to a product and 
+* Reviews are displayed on product show page
 * Users logged in or out can view reviews
 * Users logged in can create and edit their own reviews
 
