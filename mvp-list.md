@@ -15,7 +15,8 @@
 
 ### Products             
 * Products have an index page (home page!)
-* Products have a show page: includes {`:title`, `:description`, `:price`, `:shop`, `avg_rating`}                                        
+* Products have a show page: 
+  * includes {`:title`, `:description`, `:price`, `:shop`, `avg_rating`}                                        
 * Products belong to user and can be created and updated by `:owner`
 ###### deadline: Monday - Tuesday, Nov. 19th
 
@@ -28,8 +29,8 @@
 
 ### Reviews
 * User can review a product (logged in)
-* Users logged in or out can view reviews on product show page
-* Review includes {`:body`, `:user.username`, `:rating`, `:date`, `:image_url`}
+* Users logged in or out can view reviews on product show page:
+  * includes {`:body`, `:user.username`, `:rating`, `:date`, `:image_url`}
 * Users can edit and delete their own reviews
 
 ###### deadline: Thursday-Friday, Nov. 21st
