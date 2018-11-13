@@ -6,6 +6,7 @@
         id: 1,
         title: "silk on silk lampshade, blue thread, silk detailed lamp shade"
         description: "silk lampshade with details sewn by hand. fits around most lamps. material: silk and other",
+        image_url: "",
         price: 45,
         ownerId: 5,
         shop: 'Home Warmers',
@@ -15,6 +16,7 @@
         id: 2,
         title: "linen bed spread with tie ends"
         description: "100% linen, soft great quality bedspread. hand-wash only! reversible sides, sand & white",
+        image_url: "",
         price: 185,
         owner_id: 4,
         commentsIds: [],
@@ -23,6 +25,7 @@
         id: 3,
         title: "campfire personalized bug"
         description: "Campfire Mug Personalized Mug, Custom Camp Mug Mountains Hiker Gift Camping Gift // ONE Mug"
+        image_url: "",
         price: 22,
         owner_id: [1],
         commentsIds: [],
@@ -31,16 +34,19 @@
         id: 4,
         title: "blue bird painting"
         description: "little blue birds facing the horizon sitting on a fence - 100% bamboo frame"
+        image_url: "",
         price: 35,
-        owner_id: [3],
+        owner_id: 3,
         commentsIds: [],
       }
       5: {
         id: 5,
         title: "stress relief dough"
         description: "great stocking stuffer, all organic ingredients infused with essential oils"
+        image_url: "",
         price: 6,
-        owner_id: [2],
+        owner_id: 2,
+        shop:,
         commentsIds: [],
       }
       6: {
@@ -48,7 +54,7 @@
         title: "garden sign with made out of cedar blue and white"
         description: "100% home made and hand-painted"
         price: 18,
-        owner_id: [3],
+        owner_id: 3,
         commentsIds: [],
       }
     },
