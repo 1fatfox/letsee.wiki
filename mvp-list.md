@@ -15,10 +15,7 @@
 
 ### Products             
 * Products have an index page (home page!)
-* Products have a show page                
-* Products have a title                 
-* Products have a description
-* Products have a price                          
+* Products have a show page, including title, description, & price                                         
 * Products belong to user and can be created and updated by `:owner`
 ###### deadline: Monday - Tuesday, Nov. 19th
 
@@ -28,12 +25,6 @@
 * Cart can be created and updated  by a user
 * Carts can be ordered by users logged in...bonus?
 ###### deadline: Wednesday-Thursday, Nov. 20th
-
-### Cart-Products
-* Cart_products belong to a cart
-* Cart_products belong to a product
-* Cart_products can be created and updated by a user with a `cart_id` of cart.id
-###### deadline: Wednesday-Thursday, Nov. 21st
 
 ### Comments
 * Comment belongs to a user
