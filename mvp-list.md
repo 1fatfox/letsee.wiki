@@ -2,17 +2,6 @@
 
 ***
 
-
-
- |   |                |                                                                                          |
- |---|        ---     |                          ---                                                             | 
- | 1 |    `:users`    |`id`,`username`,`email`,`cart_id`,`comments`,`products`,`password_digest`,`session_token` |                                                   
- | 2 | `:products`    | `id`, `title`, `description`, `price`, `owner_id`, `comments`                            |                            
- | 3 |    `:carts`    | `id`, `user_id`, `products`                                                              |  
- | 4 |   `:comments`  | `id`, `product_id`, `user_id`,                                                           |
- | 5 |`:cart_products`| `id`, `product_id` `cart_id`                                                             | 
- |   |                |                                                                                          |
-
 ***
 
 ### Hosting on Heroku
