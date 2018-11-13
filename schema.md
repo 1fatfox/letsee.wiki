@@ -6,7 +6,7 @@
 |  `username`      |  string   | not null, indexed         |
 |  `email`         |  string   | not null, indexed, unique |
 |  `cart_id`       |  integer  | not null, indexed, unique |
-|  `shop_id`       |  integer  | indexed, unique           |
+|  `shop`          |  string   | indexed, unique           |
 | `password_digest`| string    |  not null                 |
 |  `session_token` |  string   | not null, indexed, unique |
 |  `created_at`    | datetime  | not null                  |
@@ -69,7 +69,7 @@
 
  |   |               |                                                                                        |
  |---|        ---    |                          ---                                                           |
- | 1 |    `users`    |`id`,`username`,`email`,`cart_id`,`shop_id`,`reviews`,`products`,`pw_digest`,`sess_tok` |                                                   
+ | 1 |    `users`    |`id`,`username`,`email`,`cart_id`,`shop`,`reviews`,`products`,`pw_digest`,`sess_token`  |                                                   
  | 2 | `products`    | `id`, `title`, `description`, `price`, `owner_id`, `reviews`                           |                            
  | 3 |    `carts`    | `id`, `user_id`, `productsIds`                                                         |  
  | 4 |   `reviews`   | `id`, `product_id`, `user_id`,                                                         |
