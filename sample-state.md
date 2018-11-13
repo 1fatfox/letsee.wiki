@@ -7,9 +7,8 @@
         title: "silk on silk lampshade, blue thread, silk detailed lamp shade"
         description: "silk lampshade with details sewn by hand. fits around most lamps. material: silk and other",
         price: 45,
-        owner_id: [5],
+        ownerId: 5,
         commentIds: [2, 9],
-        cartIds: [1],
         (BONUS) ShopId: [1],
       },
       2: {
@@ -17,9 +16,8 @@
         title: "linen bed spread with tie ends"
         description: "100% linen, soft great quality bedspread. hand-wash only! reversible sides, sand & white",
         price: 185,
-        owner_id: [4],
+        owner_id: 4,
         commentsIds: [],
-        cartIds: [],
       },
       3: {
         id: 3,
@@ -28,7 +26,6 @@
         price: 22,
         owner_id: [1],
         commentsIds: [],
-        cartIds: [3],
       },
       4: {
         id: 4,
@@ -37,7 +34,6 @@
         price: 35,
         owner_id: [3],
         commentsIds: [],
-        cartsIds: [3],
       }
       5: {
         id: 5,
@@ -46,7 +42,6 @@
         price: 6,
         owner_id: [2],
         commentsIds: [],
-        cartsIds: [3],
       }
       6: {
         id: 6,
@@ -55,7 +50,6 @@
         price: 18,
         owner_id: [3],
         commentsIds: [],
-        cartsIds: [3],
       }
     },
     users: {
