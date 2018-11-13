@@ -4,7 +4,7 @@
     products: {
       1: {
         id: 1,
-        title: "silk on silk lampshade, blue thread, silk detailed lamp shade"
+        title: "silk on silk lampshade, blue threaded silk details along v cool vintage lampshade"
         description: "silk lampshade with details sewn by hand. fits around most lamps. material: silk and other",
         image_url: "",
         price: 45,
