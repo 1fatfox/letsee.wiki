@@ -28,9 +28,9 @@
 
 ### Comments
 * Comment belongs to a user
-* Comment belongs to a product
+* Comment belongs to a product and are displayed on product's show page
 * Users logged in or out can view comments
-* Users logged in can add comments
+* Users logged in can add and edit comments
 * Comments can be edited and created by users logged in who have received/ordered product
 
 ###### deadline: Thursday-Friday, Nov. 21st
