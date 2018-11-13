@@ -29,7 +29,7 @@
 ### Reviews
 * Review belongs to a user
 * Review belongs to a product 
-* Reviews are displayed on product show page - include: body, user.username, rating, & date-created
+* Reviews are displayed on product show page - include: body, user.username, rating, & created_at timestamp
 * Users logged in or out can view reviews
 * Users logged in can create and edit their own reviews
 
