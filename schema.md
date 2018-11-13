@@ -45,6 +45,7 @@
 |  `id`            | integer   | not null, primary key     |
 |  `body`          |  string   | not null                  |
 |  `rating`        | integer   | not null                  |
+|  `image_url`     | integer   | not null, indexed         |
 |  `product_id`    | integer   | not null, indexed         |
 |  `user_id`       | integer   | not null, indexed         |
 |  `created_at`    | datetime  | not null                  |
