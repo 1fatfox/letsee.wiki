@@ -22,7 +22,7 @@
 |  `image_url`     | string    | not null                  |
 |  `price`         |  integer  | not null                  |
 |  `user_id`       |  integer  | not null                  |
-|  `shop_id`       | integer   |   BONUS                   |
+|  `shop`          | string    |   BONUS                   |
 |  `created_at`    | datetime  | not null                  |
 |  `updated_at`    | datetime  | not null                  |
 
