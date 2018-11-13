@@ -10,7 +10,7 @@
         price: 45,
         ownerId: 5,
         shop: 'HomeWarmers',
-        commentIds: [2, 9],
+        reviewIds: [2, 9],
       },
       2: {
         id: 2,
@@ -20,7 +20,7 @@
         price: 185,
         owner_id: 4,
         shop: 'myRoom',
-        commentsIds: [],
+        reviewIds: [],
       },
       3: {
         id: 3,
@@ -30,7 +30,7 @@
         price: 22,
         ownerId: 1,
         shop: 'goodTogo'
-        commentsIds: [],
+        reviewIds: [],
       },
       4: {
         id: 4,
@@ -40,7 +40,7 @@
         price: 35,
         ownerId: 3,
         shop: 'MyGallerWall'  
-        commentsIds: [],
+        reviewIds: [],
       }
       5: {
         id: 5,
@@ -50,7 +50,7 @@
         price: 6,
         ownerId: 2,
         shop: 'EasyPeezy',
-        commentsIds: [],
+        reviewIds: [],
       }
       6: {
         id: 6,
@@ -59,7 +59,7 @@
         price: 18,
         ownerId: 3,
         shop: 'MyGallerWall',
-        commentsIds: [],
+        reviewIds: [],
       }
     },
     users: {
