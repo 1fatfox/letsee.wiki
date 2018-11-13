@@ -21,7 +21,7 @@
 ###### deadline: Monday - Tuesday, Nov. 19th
 
 ### Carts
-* Users logged in can add and update their cart
+* Users logged in can add and update products in their cart
 * Cart can have many products
 * Cart has a show page
 * Cart can be updated by a user
