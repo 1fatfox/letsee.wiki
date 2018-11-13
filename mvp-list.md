@@ -15,7 +15,7 @@
 
 ### Products             
 * Products have an index page (home page!)
-* Products have a show page: including { `:title`, `:description`, `:price`, `:avg_rating` }                                        
+* Products have a show page: including { `:title`, `:description`, `:price`, `avg_rating` }                                        
 * Products belong to user and can be created and updated by `:owner`
 ###### deadline: Monday - Tuesday, Nov. 19th
 
