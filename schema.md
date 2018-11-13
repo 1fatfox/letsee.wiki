@@ -39,7 +39,7 @@
 |  `updated_at`    | datetime  | not null                  |
 
 
-##  `comments`
+##  `reviews`
 
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
@@ -69,10 +69,10 @@
 
  |   |               |                                                                                        |
  |---|        ---    |                          ---                                                           |
- | 1 |    `users`    |`id`,`username`,`email`,`cart_id`,`shop_id`,`comments`,`products`,`pw_digest`,`sess_tok`|                                                   
- | 2 | `products`    | `id`, `title`, `description`, `price`, `owner_id`, `comments`                          |                            
+ | 1 |    `users`    |`id`,`username`,`email`,`cart_id`,`shop_id`,`reviews`,`products`,`pw_digest`,`sess_tok` |                                                   
+ | 2 | `products`    | `id`, `title`, `description`, `price`, `owner_id`, `reviews`                           |                            
  | 3 |    `carts`    | `id`, `user_id`, `products`                                                            |  
- | 4 |   `comments`  | `id`, `product_id`, `user_id`,                                                         |
+ | 4 |   `reviews`   | `id`, `product_id`, `user_id`,                                                         |
  | 5 |`cart_products`| `id`, `product_id` `cart_id`                                                           | 
  |   |               |                                                                                        |
 
