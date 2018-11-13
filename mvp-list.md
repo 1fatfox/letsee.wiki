@@ -30,8 +30,7 @@
 * Review belongs to a user
 * Review belongs to a product and are displayed on product's show page
 * Users logged in or out can view reviews
-* Users logged in can add and edit reviews
-* Reviews can be edited and created by users logged in who have received/ordered product
+* Users logged in can create and edit their own reviews
 
 ###### deadline: Thursday-Friday, Nov. 21st
 
