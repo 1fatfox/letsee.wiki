@@ -67,13 +67,31 @@
         id: 4,
         username: "bella123",
         email: 'bella123@gmail.com',
+        cart_id:,
+        shop:,
         productIds: [2],
+        password_digest:,
+        session_token:
+      },
+      5: {
+        id: 5,
+        username: "geniebird2",
+        email: 'geniebird23@gmail.com',
+        cart_id:,
+        shop:,
+        productIds: [2],
+        password_digest:,
+        session_token:
       },
       6: {
         id: 6,
         username: "lester",
-        email:, 
+        email:,
+        cart_id:,
+        shop:,
         productIds: [1],
+        password_digest:,
+        session_token:
       }
     }
     carts: {
