@@ -15,7 +15,7 @@
 
 ### Products             
 * Products have an index page (home page!)
-* Products have a show page, including title, description, & price                                         
+* Products have a show page, including title, description, price, and avg. rating                                         
 * Products belong to user and can be created and updated by `:owner`
 ###### deadline: Monday - Tuesday, Nov. 19th
 
@@ -28,8 +28,8 @@
 
 ### Reviews
 * Review belongs to a user
-* Review belongs to a product and 
-* Reviews are displayed on product show page
+* Review belongs to a product 
+* Reviews are displayed on product show page - include: body, user.username, rating, & date-created
 * Users logged in or out can view reviews
 * Users logged in can create and edit their own reviews
 
