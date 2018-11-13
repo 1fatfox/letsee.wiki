@@ -19,6 +19,7 @@
         image_url: "",
         price: 185,
         owner_id: 4,
+        shop: 'myRoom',
         commentsIds: [],
       },
       3: {
@@ -28,6 +29,7 @@
         image_url: "",
         price: 22,
         ownerId: 1,
+        shop: 'goodTogo'
         commentsIds: [],
       },
       4: {
@@ -47,7 +49,7 @@
         image_url: "",
         price: 6,
         ownerId: 2,
-        shop: 'HomeWarmers',
+        shop: 'EasyPeezy',
         commentsIds: [],
       }
       6: {
