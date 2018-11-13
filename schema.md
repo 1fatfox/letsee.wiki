@@ -44,7 +44,7 @@
 |  `id`            | integer   | not null, primary key     |
 |  `body`          |  string   | not null                  |
 |  `rating`        | integer   | not null                  |
-|  `image_url`     | integer   | not null, indexed         |
+|  `image_url`     |  string   | not null, indexed         |
 |  `product_id`    | integer   | not null, indexed         |
 |  `user_id`       | integer   | not null, indexed         |
 |  `created_at`    | datetime  | not null                  |
@@ -55,8 +55,8 @@
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 |  `id`            | integer   | not null, primary key     |
-|  `product_id`    |  string   | not null, indexed         |
-|  `cart_id`       |  string   | not null, indexed         |
+|  `product_id`    | integer   | not null, indexed         |
+|  `cart_id`       | integer   | not null, indexed         |
 |  `created_at`    | datetime  | not null                  |
 |  `updated_at`    | datetime  | not null                  |
 
