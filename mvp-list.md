@@ -22,8 +22,8 @@
 
 ### Carts
 * Users logged in can add and update products in their cart
-* Cart can have many products
 * Cart has a show page
+  * includes `product.title`, `product.image_url`, `product.price`, `item's total`  
 * Cart can be updated by a user
 ###### deadline: Wednesday-Thursday, Nov. 20th
 
