@@ -27,10 +27,9 @@
 ###### deadline: Wednesday-Thursday, Nov. 20th
 
 ### Reviews
-* Review belongs to a user
-* Review belongs to a product 
-* Reviews are displayed on product show page - include: body, user.username, rating, & created_at timestamp
-* Users logged in or out can view reviews
+* User can review a product
+* Users logged in or out can view reviews on product show page
+* Review includes { :body, :user.username, :rating, & :date }
 * Users logged in can create and edit their own reviews
 
 ###### deadline: Thursday-Friday, Nov. 21st
