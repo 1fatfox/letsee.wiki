@@ -1,5 +1,5 @@
 ##  `users`
-******
+
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 |  `id`            | integer   | not null, primary key     |
@@ -11,10 +11,9 @@
 |  `session_token` |  string   | not null, indexed, unique |
 |  `created_at`    | datetime  | not null                  |
 |  `updated_at`    | datetime  | not null                  |
-******
 
 ##  `products`
-******
+
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 |  `id`            | integer   | not null, primary key     |
@@ -29,7 +28,7 @@
 
 
 ##  `cart`
-******
+
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 |  `id`            | integer   | not null, primary key     |
@@ -39,7 +38,7 @@
 
 
 ##  `reviews`
-******
+
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 |  `id`            | integer   | not null, primary key     |
@@ -52,7 +51,7 @@
 |  `updated_at`    | datetime  | not null                  |
 
 ##  `cart_products`
-******
+
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 |  `id`            | integer   | not null, primary key     |
