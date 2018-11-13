@@ -9,7 +9,7 @@
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can search, create, update, view and show products
-* Users can't use certain features without logging in (comments/reviews/additions)
+* Users can't use certain features without logging in (reviews/reviews/additions)
 * Users can view and search products without logging in
 ###### deadline: Thursday, Nov. 15th
 
@@ -26,12 +26,12 @@
 * Cart can be updated by a user
 ###### deadline: Wednesday-Thursday, Nov. 20th
 
-### Comments
-* Comment belongs to a user
-* Comment belongs to a product and are displayed on product's show page
-* Users logged in or out can view comments
-* Users logged in can add and edit comments
-* Comments can be edited and created by users logged in who have received/ordered product
+### Reviews
+* Review belongs to a user
+* Review belongs to a product and are displayed on product's show page
+* Users logged in or out can view reviews
+* Users logged in can add and edit reviews
+* Reviews can be edited and created by users logged in who have received/ordered product
 
 ###### deadline: Thursday-Friday, Nov. 21st
 
