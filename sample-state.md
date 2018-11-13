@@ -8,8 +8,8 @@
         description: "silk lampshade with details sewn by hand. fits around most lamps. material: silk and other",
         price: 45,
         ownerId: 5,
+        shop: 'Home Warmers',
         commentIds: [2, 9],
-        (BONUS) ShopId: [1],
       },
       2: {
         id: 2,
