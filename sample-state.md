@@ -27,7 +27,7 @@
         description: "Campfire Mug Personalized Mug, Custom Camp Mug Mountains Hiker Gift Camping Gift // ONE Mug"
         image_url: "",
         price: 22,
-        owner_id: [1],
+        ownerId: 1,
         commentsIds: [],
       },
       4: {
@@ -36,7 +36,7 @@
         description: "little blue birds facing the horizon sitting on a fence - 100% bamboo frame"
         image_url: "",
         price: 35,
-        owner_id: 3,
+        ownerId: 3,
         commentsIds: [],
       }
       5: {
@@ -45,7 +45,7 @@
         description: "great stocking stuffer, all organic ingredients infused with essential oils"
         image_url: "",
         price: 6,
-        owner_id: 2,
+        ownerId: 2,
         shop:,
         commentsIds: [],
       }
@@ -54,7 +54,7 @@
         title: "garden sign with made out of cedar blue and white"
         description: "100% home made and hand-painted"
         price: 18,
-        owner_id: 3,
+        ownerId: 3,
         commentsIds: [],
       }
     },
@@ -64,20 +64,12 @@
         username: "bella123",
         email: 'bella123@gmail.com',
         productIds: [2],
-        comments: [2, 9],
-        (BONUS) shopsIds: [1],
-        (BONUS) favoriteProductsIds: [1],
-        (BONUS) favoriteShopsIds: [2],
       },
       6: {
         id: 6,
         username: "lester",
         email:, 
         productIds: [1],
-        authoredCommentIds: [],
-        (BONUS) ownedShopsIds: [2],
-        (BONUS) favoriteProductsIds: [4],
-        (BONUS) favoriteShopsIds: [1],
       }
     }
     carts: {
