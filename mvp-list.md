@@ -20,10 +20,10 @@
 ###### deadline: Monday - Tuesday, Nov. 19th
 
 ### Carts
-* Cart belongs to a user logged in or out
+* Cart belongs to a user
 * Cart can have many products
-* Cart can be created and updated  by a user
-* Carts can be ordered by users logged in...bonus?
+* Cart has a show page
+* Cart can be updated by a user
 ###### deadline: Wednesday-Thursday, Nov. 20th
 
 ### Comments
@@ -38,8 +38,3 @@
 ###### deadline: Thursday-Friday, W9D4
 
 ***
-
-
-
-
-  MVP LIST  
