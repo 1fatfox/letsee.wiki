@@ -73,3 +73,11 @@
  | 4 |   `:comments`  | `id`, `product_id`, `user_id`,                                                           |
  | 5 |`:cart_products`| `id`, `product_id` `cart_id`                                                             | 
  |   |                |                                                                                          |
+
+
+|   |                   |     |                     BONUS                     |    ---   |
+|---|       ---         | --- |                      ---                      |    ---   |
+| 5 |     Checkout      |     |                                               |   BONUS  |
+| 6 |      Shops        |     |                                               |   BONUS  |
+| 7 |     Categories    |     |                                               |   BONUS  |
+| 8 |     Favorites     |     |                                               |   BONUS  |
