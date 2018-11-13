@@ -9,7 +9,7 @@
         image_url: "",
         price: 45,
         ownerId: 5,
-        shop: 'Home Warmers',
+        shop: 'HomeWarmers',
         commentIds: [2, 9],
       },
       2: {
@@ -47,7 +47,7 @@
         image_url: "",
         price: 6,
         ownerId: 2,
-        shop:,
+        shop: 'HomeWarmers',
         commentsIds: [],
       }
       6: {
@@ -56,6 +56,7 @@
         description: "100% home made and hand-painted"
         price: 18,
         ownerId: 3,
+        shop: 'MyGallerWall',
         commentsIds: [],
       }
     },
