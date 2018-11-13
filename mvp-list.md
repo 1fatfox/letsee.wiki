@@ -29,7 +29,7 @@
 ### Reviews
 * User can review a product
 * Users logged in or out can view reviews on product show page
-* Review includes { :body, :user.username, :rating, & :date }
+* Review includes { `:body`, `:user.username`, `:rating`, & `:date` }
 * Users logged in can create and edit their own reviews
 
 ###### deadline: Thursday-Friday, Nov. 21st
