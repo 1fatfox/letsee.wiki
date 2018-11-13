@@ -61,8 +61,8 @@
     users: {
       4: {
         id: 4,
-        username: "budapest",
-        email: ,
+        username: "bella123",
+        email: 'bella123@gmail.com',
         productIds: [2],
         comments: [2, 9],
         (BONUS) shopsIds: [1],
