@@ -25,7 +25,7 @@
 |  `updated_at`    | datetime  | not null                  |
 
 
-##  `cart`
+##  `carts`
 
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
