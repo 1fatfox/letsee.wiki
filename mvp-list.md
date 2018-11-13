@@ -17,7 +17,7 @@
 * Users logged in can create, update, and delete products             
 * Products have an index page (home page!)
 * Products have a show page: 
-  * includes `:title`, `:description`, `:price`, `:shop`, `avg_rating`                                       
+  * includes `:title`, `:description`, `image_url`, `:price`, `:shop`, `avg_rating`                                       
 ###### deadline: Monday - Tuesday, Nov. 19th
 
 ### Carts
