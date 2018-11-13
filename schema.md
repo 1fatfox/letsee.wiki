@@ -60,6 +60,11 @@
 |  `updated_at`    | datetime  | not null                  |
 
 
+
+
+
+
+
  |   |                |                                                                                          |
  |---|        ---     |                          ---                                                             | 
  | 1 |    `:users`    |`id`,`username`,`email`,`cart_id`,`comments`,`products`,`password_digest`,`session_token` |                                                   
