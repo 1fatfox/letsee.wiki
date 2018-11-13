@@ -23,7 +23,7 @@
 ### Carts
 * Users logged in can add and update products in their cart
 * Cart has a show page
-  * includes `item(s)_total`, `products`, 
+  * includes `item(s)_total`, `products` 
     * product includes `title`, `image_url`, `price`  
 * Cart can be updated by a user
 ###### deadline: Wednesday-Thursday, Nov. 20th
