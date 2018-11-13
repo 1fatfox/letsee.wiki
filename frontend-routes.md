@@ -14,8 +14,8 @@ The following routes, defined in App, will render components between NavBar and 
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/users/:userId`
-  * `ProfileComponent`
+* `/users/:shop`
+  * `ShopComponent`
   * `Cart`
     * `CartProduct`
 * `/products/new`
